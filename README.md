@@ -1,13 +1,17 @@
-### Hi there 👋, I'm Paulo Henrique Rosa
+# Olá, eu sou o Paulo Henrique 👋
 
-<img align="right" src="https://raw.githubusercontent.com/paulohenriquerosa/paulohenriquerosa/master/img/computer-illustration.png" width="350"/>
+Senior Software Engineer com foco em **backend Python e IA aplicada**.
 
-I'm a Fullstack developer
+- Construo plataformas de dados em tempo real: telemetria IoT com MQTT, RabbitMQ, Celery e TimescaleDB.
+- Levo LLMs para produção: agentes com tool calling, RAG, guardrails, tracing e evals.
+- Desenvolvo com agentes de código no dia a dia: Claude Code, skills, subagentes, MCPs e fluxos guiados por especificação.
+- Também trabalho com visão computacional e dados geoespaciais (drones, LiDAR, ortomosaicos).
 
-- 🔭 I’m currently working on my own projects
-- 🌱 I’m currently learning Dart/Flutter
-- 💬 Ask me about Node.JS, React.JS, React Native & Flutter
-- 📫 How to reach me [paulohenriquerosa04@gmail.com](mailto:paulohenriquerosa04@gmail.com)
+**Stack principal:** Python · FastAPI · Celery · RabbitMQ · Redis · PostgreSQL/PostGIS/TimescaleDB · Docker · AWS · Next.js · TypeScript · Go · Rust
 
-[![Twitter Badge](https://img.shields.io/badge/-@palhorique-1ca0f1?style=flat-square&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/palhorique)](https://twitter.com/palhorique)
-[![Linkedin Badge](https://img.shields.io/badge/-Paulo%20Henrique%20Rosa-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/paulo-henrique-rosa)](https://www.linkedin.com/in/paulo-henrique-rosa)
+### Projetos em destaque
+
+- **[AgroXY](https://github.com/paulohenriquerosa/agroxy)**: análises agrícolas sobre ortomosaicos de drone (FastAPI, Next.js, U-Net, PostGIS).
+- **[quant-feed-rust](https://github.com/paulohenriquerosa/quant-feed-rust)**: ingestão de dados de mercado em tempo real e de baixa latência em Rust.
+
+📫 [LinkedIn](https://www.linkedin.com/in/paulo-henrique-rosa) · paulohenriquerosa04@gmail.com
